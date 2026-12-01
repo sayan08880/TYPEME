@@ -1,0 +1,25 @@
+{
+  "name": "typeme",
+  "version": "1.0.0",
+  "description": "TypeLux / TYPEME — Beautiful typing practice app (Node.js)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "typing",
+    "practice",
+    "typewriter",
+    "nodejs"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.21.2",
+    "multer": "^1.4.5-lts.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
