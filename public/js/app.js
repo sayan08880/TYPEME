@@ -588,6 +588,8 @@ document.addEventListener('DOMContentLoaded', () => {
         showStartPanel();
     }
 
+    document.addEventListener('cheat-detected', doRestart);
+
     // Active panel buttons
     document.getElementById('restartBtn').addEventListener('click', doRestart);
     document.getElementById('newStoryBtn').addEventListener('click', doNewStory);
